@@ -202,7 +202,3 @@ REACT_APP_API_URL=https://your-backend-url.com/api
 4. Push to the branch
 5. Create a Pull Request
 
-## License
-
-MIT License - see LICENSE file for details
->>>>>>> b4099f9 (Frontend)
